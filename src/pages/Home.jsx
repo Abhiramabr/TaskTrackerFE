@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { createTask } from '../services/AllApi';
+import { Link } from 'react-router-dom';
 
 const Home = () => {
 
@@ -110,6 +111,11 @@ const Home = () => {
         >
           Submit
         </button>
+        <Link to={'/viewTasks'}
+          className="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600"
+        >
+          View Tasks
+        </Link>
 
       </div>
     </div>
